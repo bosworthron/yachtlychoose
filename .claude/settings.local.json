@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Out-File *)",
+      "PowerShell(cd \"R:\\\\claudebot\\\\yachtlychoose\"; $env:ANTHROPIC_API_KEY=\"placeholder\"; npx next dev --port 3000)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(New-Item *)",
+      "PowerShell(gh auth *)"
+    ]
+  }
+}
