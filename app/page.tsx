@@ -133,7 +133,7 @@ function Background() {
 
 // ─── HEADER ─────────────────────────────────────────────────────────────────
 
-const DONATE_URL = 'https://donate.m4kamerica.com/grower/ronald-bosworth';
+const DONATE_URL = 'https://donate.m4kamerica.com/omaha-2026';
 
 function Header() {
   return (
